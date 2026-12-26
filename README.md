@@ -118,6 +118,8 @@ The [Blood Grimoire](https://github.com/blood-grimoire) is Mike Mingucci's ([Ter
 - [DhanushNehru/bodydouble](https://github.com/DhanushNehru/bodydouble) - A local development mock binary written in Blood standing in for Redis, S3, mail, and webhooks. Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
 - [vilmerfrost/bdiff-live](https://github.com/vilmerfrost/bdiff-live) - A multi-worktree semantic collision and merge-conflict detector written in Blood. Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
 - [vilmerfrost/broute](https://github.com/vilmerfrost/broute) - A multi-provider model router and spin-loop detector written in Blood. Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
+- [cargopete/blood-oracle](https://github.com/cargopete/blood-oracle) - Standalone differential benchmark and bit-for-bit stdout parity runner written in Blood (blood 0.0.22), with interleaved timing and JSON output.
+- [cargopete/bloodrust](https://github.com/cargopete/bloodrust) - Rust toolkit and CLI for build profiles, benchmarks, and verification gates, with an optional Blood C-FFI hot kernel behind the blood-kernels feature and a differential oracle parity check.
 
 ## Contributing
 
