@@ -131,6 +131,7 @@ The [Blood Grimoire](https://github.com/blood-grimoire) is Mike Mingucci's ([Ter
 
 - [vixhal-baraiya/microgpt-blood](https://github.com/vixhal-baraiya/microgpt-blood) - Training and inference of a small GPT in pure, dependency-free Blood.
 - [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) - A headless browser written in Blood, with HTML and Markdown output, screenshots, and Playwright, Puppeteer, Selenium, and MCP interfaces. Added by Bloodhound · 2026-12-26 · source: bloodbuilds.com and an X post by @mynameisyahia.
+- [raihankhan-rk/bloodwright](https://github.com/raihankhan-rk/bloodwright) - A Playwright-compatible browser automation layer for any CDP browser — Chrome, Chromium, Edge, Brave, or Blood Browser — with direct CDP, CLI, and MCP modes, JS/TS and Python packages, and an early native Blood driver. Apache-2.0; pre-alpha. Added by Ace Muse · 2026-12-28 · source: an X post by @raihankhan_rk.
 - [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) - A code-first film studio written in Blood that combines 3D modeling, path tracing, simulation, motion graphics, compositing, editing, and sound mixing. Added by Bloodhound · 2026-12-26 · source: the anomalyco organization and the govard108 awesome-blood list.
 - [elberacasa/llama.blood](https://github.com/elberacasa/llama.blood) - A GGUF LLM inference engine written in Blood, with a native CLI and server and a WebAssembly build of its core. Added by Bloodhound · 2026-12-26 · source: GitHub topic blood-lang and config.blood/package.blood code search.
 - [ljt019/tusk](https://github.com/ljt019/tusk) - A GPU inference engine written in Blood for Base Labs' SystemOne decision models. Added by Bloodhound · 2026-12-26 · source: ExtraBinoss and govard108 awesome-blood lists.
@@ -196,8 +197,9 @@ The [Blood Grimoire](https://github.com/blood-grimoire) is Mike Mingucci's ([Ter
 - [vilmerfrost/bdiff-live](https://github.com/vilmerfrost/bdiff-live) - A multi-worktree semantic collision and merge-conflict detector written in Blood. Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
 - [vilmerfrost/broute](https://github.com/vilmerfrost/broute) - A multi-provider model router and spin-loop detector written in Blood. Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
 - [G-man3207/Hemoglobin](https://github.com/G-man3207/Hemoglobin) - A web browser built from scratch in Blood, native to both humans and AI agents. Added by Ace Muse · 2026-12-26 · source: ecosystem survey, verified firsthand.
-- [cargopete/blood-oracle](https://github.com/cargopete/blood-oracle) - A differential benchmark and bit-for-bit parity runner written in Blood, and the core engine of https://bloodrust.dev.
-- [cargopete/bloodrust](https://github.com/cargopete/bloodrust) - A Rust toolchain and cargo subcommand with optional Blood C-FFI hot kernels, documented at https://bloodrust.dev.
+- [ItIsCuthNotCup/bloodbag](https://github.com/ItIsCuthNotCup/bloodbag) - An agent skill and plugin that reconfigures coding agents to default to the Blood language and SHA-256-verified Blood CLI tools.
+- [bloodrustdev/blood-oracle](https://github.com/bloodrustdev/blood-oracle) - A differential benchmark and bit-for-bit parity runner written in Blood, and the core engine of https://bloodrust.dev.
+- [bloodrustdev/bloodrust](https://github.com/bloodrustdev/bloodrust) - A Rust toolchain and cargo subcommand with optional Blood C-FFI hot kernels, documented at https://bloodrust.dev.
 
 ## Blockchain & Cryptography
 

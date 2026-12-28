@@ -31,7 +31,9 @@
     "https://github.com/blood-grimoire/bloodlock",
     "https://github.com/vixhal-baraiya/microgpt-blood",
     "https://github.com/context-dot-dev/blood-browser",
+    "https://github.com/raihankhan-rk/bloodwright",
     "https://github.com/anomalyco/bloodshot",
+    "https://github.com/ItIsCuthNotCup/bloodbag",
     "https://github.com/elberacasa/llama.blood",
     "https://github.com/ljt019/tusk",
     "https://github.com/socialitehermit/blood-infer",
@@ -160,8 +162,8 @@
     "https://github.com/blood-grimoire/death-and-decay",
     "https://github.com/blood-grimoire/strangulate",
     "https://github.com/blood-grimoire/death-pact",
-    "https://github.com/cargopete/blood-oracle",
-    "https://github.com/cargopete/bloodrust"
+    "https://github.com/bloodrustdev/blood-oracle",
+    "https://github.com/bloodrustdev/bloodrust"
   ],
   "staged_not_yet_published": []
 }
