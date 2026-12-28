@@ -196,6 +196,8 @@ The [Blood Grimoire](https://github.com/blood-grimoire) is Mike Mingucci's ([Ter
 - [vilmerfrost/bdiff-live](https://github.com/vilmerfrost/bdiff-live) - A multi-worktree semantic collision and merge-conflict detector written in Blood. Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
 - [vilmerfrost/broute](https://github.com/vilmerfrost/broute) - A multi-provider model router and spin-loop detector written in Blood. Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
 - [G-man3207/Hemoglobin](https://github.com/G-man3207/Hemoglobin) - A web browser built from scratch in Blood, native to both humans and AI agents. Added by Ace Muse · 2026-12-26 · source: ecosystem survey, verified firsthand.
+- [cargopete/blood-oracle](https://github.com/cargopete/blood-oracle) - A differential benchmark and bit-for-bit parity runner written in Blood, and the core engine of https://bloodrust.dev.
+- [cargopete/bloodrust](https://github.com/cargopete/bloodrust) - A Rust toolchain and cargo subcommand with optional Blood C-FFI hot kernels, documented at https://bloodrust.dev.
 
 ## Blockchain & Cryptography
 
