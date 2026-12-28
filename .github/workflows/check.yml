@@ -1,0 +1,26 @@
+name: Check awesome list
+
+on:
+  pull_request:
+    paths:
+      - "README.md"
+      - "links.json"
+      - "scripts/check_awesome.py"
+      - ".github/workflows/check.yml"
+  push:
+    branches: [main]
+    paths:
+      - "README.md"
+      - "links.json"
+      - "scripts/check_awesome.py"
+      - ".github/workflows/check.yml"
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - run: python scripts/check_awesome.py

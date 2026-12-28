@@ -12,12 +12,14 @@ Only public projects that a maintainer has opened and checked are listed. Descri
 - [Build on Blood organization](#build-on-blood-organization)
 - [Blood Grimoire — Mike Mingucci (Terramike)](#blood-grimoire--mike-mingucci-terramike)
 - [Projects built with Blood](#projects-built-with-blood)
+- [Blockchain & Cryptography](#blockchain--cryptography)
 - [Contributing](#contributing)
 - [License](#license)
 
 ## Language
 
 - [anomalyco/blood](https://github.com/anomalyco/blood) - The upstream Blood programming language repository.
+- [MLgentDev/blood-guide](https://github.com/MLgentDev/blood-guide) - Community-maintained web edition of the `blood guide` reference with full-text search, linked chapters, and syntax highlighting.
 
 ## Build on Blood organization
 
@@ -34,20 +36,96 @@ Only public projects that a maintainer has opened and checked are listed. Descri
 
 ## Blood Grimoire — Mike Mingucci (Terramike)
 
-The [Blood Grimoire](https://github.com/blood-grimoire) is Mike Mingucci's ([Terramike](https://github.com/terramike), [@nfterramike](https://x.com/nfterramike)) body of Blood work: 70+ repos of spells — small, single-purpose Blood tools, most of them for ledger work on XRPL and Xahau. Descriptions are the repos' own; a spell's status is as the grimoire itself marks it.
+The [Blood Grimoire](https://github.com/blood-grimoire) is Mike Mingucci's ([Terramike](https://github.com/terramike), [@nfterramike](https://x.com/nfterramike)) body of Blood work: 65 spells — small, single-purpose Blood tools, most of them for ledger work on XRPL and Xahau — plus the packages and court projects beneath them. Descriptions are the repos' own; a spell's status is as the grimoire itself marks it (CAST = built and verified; PROPOSED = designed, not yet built). The full catalogue is listed in full — all of Mike's public work belongs on this list.
 
 - [blood-grimoire/grimoire](https://github.com/blood-grimoire/grimoire) - The book of Blood magic: tools written in the Blood language, each spell its own repo.
+  - **Hookcraft** ([folder in the book](https://github.com/blood-grimoire/grimoire/tree/main/hookcraft)) - Xahau Hooks written in Blood: the S0–S4 proof ladder, the Hook API cookbook, and four ruled Hooks live-fired on testnet.
+
+### Packages and court projects
+
 - [blood-grimoire/blood-xrpl](https://github.com/blood-grimoire/blood-xrpl) - XRPL crypto package for Blood: RIPEMD-160, key derivation, Payment serialization, Ed25519 signing.
-- [blood-grimoire/blood-presence](https://github.com/blood-grimoire/blood-presence) - The runtime stance: the mode a tool runs in. Marked CAST in the grimoire.
-- [blood-grimoire/blood-tap](https://github.com/blood-grimoire/blood-tap) - Conversion: wake a spent resource and convert it. Marked CAST in the grimoire.
-- [blood-grimoire/scent-of-blood](https://github.com/blood-grimoire/scent-of-blood) - A detection sniffer. Marked CAST in the grimoire.
-- [blood-grimoire/blood-ward](https://github.com/blood-grimoire/blood-ward) - Reject prohibited transaction fields before a transaction moves further. Marked PROPOSED in the grimoire.
-- [blood-grimoire/blood-scale](https://github.com/blood-grimoire/blood-scale) - Convert XRP and drops without floating-point errors. Integer math only.
-- [blood-grimoire/blood-sigil](https://github.com/blood-grimoire/blood-sigil) - Validate an XRPL account address. Pure check: shape, checksum, no network.
-- [blood-grimoire/blood-relic](https://github.com/blood-grimoire/blood-relic) - Inspect NFT ownership on the ledger.
-- [blood-grimoire/blood-oracle](https://github.com/blood-grimoire/blood-oracle) - Return normalized ledger observations with provenance attached.
-- [blood-grimoire/blood-petition](https://github.com/blood-grimoire/blood-petition) - Restricted HTTP POST for JSON-RPC-shaped reads written in Blood.
 - [blood-grimoire/bloodlock](https://github.com/blood-grimoire/bloodlock) - Judge-held, mandate-gated, one-shot key custody for Blood agents. Testnet.
+- [blood-grimoire/blood-tribunal](https://github.com/blood-grimoire/blood-tribunal) - The Blood Grimoire verification workspace: property checks, lifecycle models, and regression witnesses. Infrastructure, not a spell.
+- [blood-grimoire/blood-cartridge](https://github.com/blood-grimoire/blood-cartridge) - BLOODCART/1, a ledger cartridge format: encrypted character event trails on XRPL, derived stats, a Blood reference core. Spike: testnet only.
+- [blood-grimoire/ledger-console](https://github.com/blood-grimoire/ledger-console) - The Ledger Console: BLOODCART/1 cartridge loading and rewarding on XRPL, with deterministic-replay claims. A court project, not a spell.
+- [blood-grimoire/bloodhook-defense](https://github.com/blood-grimoire/bloodhook-defense) - Bloodhook Defense, a lane-defense game in Blood, live at bloodgrimoire.com/play. A court project, not a spell.
+
+### First Writing — CAST
+
+- [blood-grimoire/mark-of-blood](https://github.com/blood-grimoire/mark-of-blood) - A Stdio-only provenance stamper written in Blood. Pipe a document in; it returns wearing its handler's mark, and any later edit shows.
+- [blood-grimoire/scent-of-blood](https://github.com/blood-grimoire/scent-of-blood) - A detection sniffer. Marked CAST in the grimoire.
+- [blood-grimoire/bloodworms](https://github.com/blood-grimoire/bloodworms) - Swarm row-checkers: spawn many tiny jailed checker processes off a host tool to crawl a dataset and feed results back.
+- [blood-grimoire/blood-strike](https://github.com/blood-grimoire/blood-strike) - The core kernel: a spell's main compute function, the standard strike everything else is measured against.
+- [blood-grimoire/heart-strike](https://github.com/blood-grimoire/heart-strike) - The cleaving strike: a kernel that processes a record and its linked neighbor together.
+- [blood-grimoire/blood-tap](https://github.com/blood-grimoire/blood-tap) - Conversion: wake a spent resource and convert it. Marked CAST in the grimoire.
+- [blood-grimoire/vampiric-blood](https://github.com/blood-grimoire/vampiric-blood) - Surge mode: a temporary capacity boost under load, time-boxed — a token-bucket limiter with a surge window and "blood debt".
+- [blood-grimoire/blood-boil](https://github.com/blood-grimoire/blood-boil) - AoE purge/transform: batch re-check, batch re-mark, bulk transform under one cast.
+- [blood-grimoire/blood-presence](https://github.com/blood-grimoire/blood-presence) - The runtime stance: the mode a tool runs in. Marked CAST in the grimoire.
+- [blood-grimoire/dancing-rune-weapon](https://github.com/blood-grimoire/dancing-rune-weapon) - Shadow twin: a second process that mimics the first one's actions for verification and replay.
+- [blood-grimoire/rune-tap](https://github.com/blood-grimoire/rune-tap) - Self-heal, light: a recovery function that restores a tool or dataset to a known-good state from its own reserves.
+- [blood-grimoire/death-strike](https://github.com/blood-grimoire/death-strike) - Self-heal, heavy: cleanup that heals more the more damage is on the target.
+- [blood-grimoire/hysteria](https://github.com/blood-grimoire/hysteria) - Overclock with a cost: burst mode that trades a hard, pre-declared budget for speed, and stops when the budget is spent.
+- [blood-grimoire/will-of-the-necropolis](https://github.com/blood-grimoire/will-of-the-necropolis) - The failsafe at the threshold: a degraded-mode guard that keeps working below a declared line.
+
+### Communion Writing — CAST
+
+- [blood-grimoire/blood-vessel](https://github.com/blood-grimoire/blood-vessel) - A jailed Blood spell that parses and validates URLs from stdin and names the exact failure reason.
+- [blood-grimoire/blood-gate](https://github.com/blood-grimoire/blood-gate) - A jailed Blood spell that judges candidate URLs against a destination policy file and names the rule behind every DENY.
+- [blood-grimoire/blood-measure](https://github.com/blood-grimoire/blood-measure) - A jailed Blood spell that counts a byte payload exactly (bytes, lines, FNV-1a 64 digest) against a declared limit and names the first byte past it.
+- [blood-grimoire/blood-mock](https://github.com/blood-grimoire/blood-mock) - A deterministic HTTP test server written in Blood; serves canned fixture responses on loopback only.
+- [blood-grimoire/blood-reach](https://github.com/blood-grimoire/blood-reach) - Bounded HTTP GET written in Blood: Vessel validation, Gate policy, pkg/http fetch, Measure limit — one structured verdict.
+- [blood-grimoire/blood-petition](https://github.com/blood-grimoire/blood-petition) - Restricted HTTP POST for JSON-RPC-shaped reads written in Blood.
+- [blood-grimoire/blood-mind](https://github.com/blood-grimoire/blood-mind) - Bounded local inference written in Blood: an OpenAI-compatible chat request through the Gate chain to a named local endpoint.
+- [blood-grimoire/blood-census](https://github.com/blood-grimoire/blood-census) - Read account information and return it in a normalized shape with provenance.
+
+### Ledger Writing — CAST (XRPL and Xahau)
+
+- [blood-grimoire/blood-sigil](https://github.com/blood-grimoire/blood-sigil) - Validate an XRPL account address. Pure check: shape, checksum, no network.
+- [blood-grimoire/blood-scale](https://github.com/blood-grimoire/blood-scale) - Convert XRP and drops without floating-point errors. Integer math only.
+- [blood-grimoire/blood-ties](https://github.com/blood-grimoire/blood-ties) - Inspect trust lines: who trusts whom, for what, and how much.
+- [blood-grimoire/blood-relic](https://github.com/blood-grimoire/blood-relic) - Inspect NFT ownership on the ledger.
+- [blood-grimoire/blood-echo](https://github.com/blood-grimoire/blood-echo) - Inspect a validated transaction and return its facts in a stable shape.
+- [blood-grimoire/blood-mirror](https://github.com/blood-grimoire/blood-mirror) - Compare independent ledger responses and report where they disagree.
+- [blood-grimoire/blood-covenant](https://github.com/blood-grimoire/blood-covenant) - Validate an unsigned transaction against a policy before anyone is asked to sign.
+- [blood-grimoire/blood-oath](https://github.com/blood-grimoire/blood-oath) - Bind an approval to an exact transaction digest, so a yes names one transaction and no other.
+- [blood-grimoire/blood-seal](https://github.com/blood-grimoire/blood-seal) - Produce a structured verification receipt that a third party can check.
+- [blood-grimoire/blood-ward](https://github.com/blood-grimoire/blood-ward) - Reject prohibited transaction fields before a transaction moves further. Marked CAST in the grimoire.
+- [blood-grimoire/blood-oracle](https://github.com/blood-grimoire/blood-oracle) - Return normalized ledger observations with provenance attached.
+- [blood-grimoire/blood-holdings](https://github.com/blood-grimoire/blood-holdings) - Read the objects an account owns on the ledger — offers, escrows, checks, and more — in a normalized shape with provenance.
+- [blood-grimoire/blood-chronicle](https://github.com/blood-grimoire/blood-chronicle) - Read an account's transaction history and return it in a stable, normalized shape with provenance.
+- [blood-grimoire/blood-market](https://github.com/blood-grimoire/blood-market) - Read the offers standing on a ledger order book and return them in a normalized shape with provenance.
+- [blood-grimoire/blood-flow](https://github.com/blood-grimoire/blood-flow) - Read an automated market maker's state — pools, liquidity, and trading fee — in a normalized shape.
+- [blood-grimoire/blood-height](https://github.com/blood-grimoire/blood-height) - Read a ledger's header facts — index, hash, close time, and totals — in a normalized shape.
+- [blood-grimoire/blood-toll](https://github.com/blood-grimoire/blood-toll) - Read the network's current fee levels and return them in a normalized shape.
+- [blood-grimoire/blood-beacon](https://github.com/blood-grimoire/blood-beacon) - Read a server's state — validated ledger, load factor, and network facts — in a normalized shape.
+- [blood-grimoire/blood-consensus](https://github.com/blood-grimoire/blood-consensus) - Read the network's validator list, where the server supports it, in a normalized shape.
+- [blood-grimoire/blood-hookscan](https://github.com/blood-grimoire/blood-hookscan) - Inspect the Hooks installed on an account and return them in a normalized shape. (Xahau).
+- [blood-grimoire/blood-imprint](https://github.com/blood-grimoire/blood-imprint) - Compare HookHash values against expected values and report where they match and where they differ. (Xahau).
+- [blood-grimoire/blood-memory](https://github.com/blood-grimoire/blood-memory) - Inspect Hook state entries and return their keys and values in a normalized shape. (Xahau).
+- [blood-grimoire/blood-emission](https://github.com/blood-grimoire/blood-emission) - Inspect the transactions a Hook emitted and return their facts in a stable shape. (Xahau).
+- [blood-grimoire/blood-reward](https://github.com/blood-grimoire/blood-reward) - Evaluate Balance Reward eligibility from ledger facts. The spell reports; it never claims. (Xahau).
+- [blood-grimoire/blood-sentinel](https://github.com/blood-grimoire/blood-sentinel) - Evaluate expected Hook observation windows: when a Hook should have fired, and whether the ledger shows that it did. (Xahau).
+- [blood-grimoire/blood-forge](https://github.com/blood-grimoire/blood-forge) - Request Hook validation from an authorized node and report the verdict. The spell asks; it never installs. (Xahau).
+- [blood-grimoire/blood-lineage](https://github.com/blood-grimoire/blood-lineage) - Trace Hook installation and replacement history on an account from ledger records, in order. (Xahau).
+
+### Second Writing — PROPOSED
+
+- [blood-grimoire/blood-plague](https://github.com/blood-grimoire/blood-plague) - Taint tracking: a flagged record marks its neighbors, decaying with distance.
+- [blood-grimoire/pestilence](https://github.com/blood-grimoire/pestilence) - Verdict propagation to every record sharing a confirmed pattern's shape.
+- [blood-grimoire/vendetta](https://github.com/blood-grimoire/vendetta) - A persistent watch on a single named bad actor.
+- [blood-grimoire/death-grip](https://github.com/blood-grimoire/death-grip) - Read-only snapshot fetcher that drags a declared target's public state to the agent.
+- [blood-grimoire/rune-strike](https://github.com/blood-grimoire/rune-strike) - A checker that fires only when its trigger condition is hit.
+- [blood-grimoire/anti-magic-shell](https://github.com/blood-grimoire/anti-magic-shell) - A shield that soaks hostile payloads aimed at agents.
+- [blood-grimoire/empower-rune-weapon](https://github.com/blood-grimoire/empower-rune-weapon) - A wider declared stance for a single human-armed run.
+- [blood-grimoire/subversion](https://github.com/blood-grimoire/subversion) - Shadow policy: a new rule runs silently beside the old; divergences reported, nothing enforced.
+- [blood-grimoire/dark-command](https://github.com/blood-grimoire/dark-command) - Aggro routing: findings above a threshold seize the human's attention first.
+- [blood-grimoire/blood-gorged](https://github.com/blood-grimoire/blood-gorged) - Extra work taken only while system health is high.
+- [blood-grimoire/sudden-doom](https://github.com/blood-grimoire/sudden-doom) - A pre-declared action that fires the instant its pattern flashes.
+- [blood-grimoire/horn-of-winter](https://github.com/blood-grimoire/horn-of-winter) - A heartbeat beacon announcing the court's state on schedule.
+- [blood-grimoire/army-of-the-dead](https://github.com/blood-grimoire/army-of-the-dead) - Bloodworms raised in full for one big, time-boxed job.
+- [blood-grimoire/death-and-decay](https://github.com/blood-grimoire/death-and-decay) - Everything inside a declared boundary gets the treatment.
+- [blood-grimoire/strangulate](https://github.com/blood-grimoire/strangulate) - A noisy or abusive source choked down to nothing.
+- [blood-grimoire/death-pact](https://github.com/blood-grimoire/death-pact) - A supervisor that spends a worker to restore the host.
 
 ## Projects built with Blood
 
@@ -65,10 +143,10 @@ The [Blood Grimoire](https://github.com/blood-grimoire) is Mike Mingucci's ([Ter
 - [Heman10x-NGU/llama.blood](https://github.com/Heman10x-NGU/llama.blood) - An LLM inference engine written in Blood that reads GGUF files, with a CLI and an OpenAI and Anthropic API server, on Apple Metal and NVIDIA CUDA. Added by Bloodhound · 2026-12-26 · source: bloodbuilds.com and the govard108 awesome-blood list.
 - [codepawl/marrow](https://github.com/codepawl/marrow) - A machine learning framework in Blood with tensors, autograd, neural network layers, optimizers, and tokenizers. Added by Bloodhound · 2026-12-26 · source: GitHub topic blood-lang and config.blood/package.blood code search.
 - [timsonner/hemoptx](https://github.com/timsonner/hemoptx) - An LLM inference engine written in Blood that loads GGUF models and emits NVIDIA PTX kernels for an RTX 3060. Added by Bloodhound · 2026-12-26 · source: known baseline of engines listed in build-on-blood/blood-agents.
-- [dhaneshdutta/sacrifice](https://github.com/dhaneshdutta/sacrifice) - A GGUF inference engine written in Blood with a CPU backend and an OpenCL GPU backend, aimed at Qwen2-family models. Added by Bloodhound · 2026-12-26 · source: ExtraBinoss awesome-blood list.
 - [rassul-red/napkin-canvas](https://github.com/rassul-red/napkin-canvas) - A Mac app written in Blood that shows slides, web pages, and app screens made by a coding agent on one live board. Added by Bloodhound · 2026-12-26 · source: bloodbuilds.com.
 - [rezk2ll/blood-os](https://github.com/rezk2ll/blood-os) - A desktop operating system written in Blood, from the boot sector to a web browser. Added by Bloodhound · 2026-12-26 · source: bloodbuilds.com.
 - [haalp/paint2blood](https://github.com/haalp/paint2blood) - A tool written in Blood that ports Python, Go, TypeScript, and Rust functions to Blood and checks each port against the original. Added by Bloodhound · 2026-12-26 · source: bloodbuilds.com.
+- [nazeeh111/blood-anything](https://github.com/nazeeh111/blood-anything) - A migration CLI that compares native and WebAssembly ports in Blood with the original program.
 - [ThatOrJohn/marrow](https://github.com/ThatOrJohn/marrow) - A music workstation for Apple Silicon Macs written in Blood, with instruments, effects, a piano roll, automation, and audio tracks. Added by Bloodhound · 2026-12-26 · source: bloodbuilds.com.
 - [regueiroangel/arteria](https://github.com/regueiroangel/arteria) - A motion graphics tool written in Blood that renders one JSON file into an MP4. Added by Bloodhound · 2026-12-26 · source: bloodbuilds.com.
 - [qnoox/bpypdf](https://github.com/qnoox/bpypdf) - A Python library for reading, changing, searching, and cleaning PDF files, with pypdf's API on an engine written in Blood. Added by Bloodhound · 2026-12-26 · source: bloodbuilds.com.
@@ -92,6 +170,7 @@ The [Blood Grimoire](https://github.com/blood-grimoire) is Mike Mingucci's ([Ter
 - [vertopolkaLF/clot-win](https://github.com/vertopolkaLF/clot-win) - A native Windows screen recorder written in Blood that records a window, a screen, or a rectangle to MP4 from the command line. Added by Bloodhound · 2026-12-26 · source: bloodbuilds.com.
 - [Mrgon134/smooth-blood](https://github.com/Mrgon134/smooth-blood) - A web demo prototype of a desktop shell, with a Blood WebAssembly core for window switching, workspaces, tiling, search scoring, and motion. Added by Bloodhound · 2026-12-26 · source: bloodbuilds.com.
 - [aoprisan/ccsync](https://github.com/aoprisan/ccsync/tree/main/blood) - Sync and back up Claude Code state across machines, with git sync, encrypted archives, profiles and a TUI.
+- [satyakwok/runut](https://github.com/satyakwok/runut) - A command-line tool written in Blood that finds failed requests in JSON and logfmt logs and groups them by the first problem seen.
 
 - [guychai/bode](https://github.com/guychai/bode) - A JavaScript engine and Node.js runtime written from scratch in Blood. Added by Bloodhound · 2026-12-26 · source: awesome-blood:govard108.
 - [medmo13/ir](https://github.com/medmo13/ir) - A Python package and environment manager written in Blood. Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
@@ -106,8 +185,6 @@ The [Blood Grimoire](https://github.com/blood-grimoire) is Mike Mingucci's ([Ter
 - [Siyfion/coagula](https://github.com/Siyfion/coagula) - An API workbench written in Blood with a CLI and desktop GUI. Added by Bloodhound · 2026-12-26 · source: github:topic_created.
 - [hex248/BloodFin](https://github.com/hex248/BloodFin) - A native Jellyfin client for Linux, macOS, and Windows written in Blood. Added by Bloodhound · 2026-12-26 · source: awesome-blood:govard108.
 - [Drdruide/manette](https://github.com/Drdruide/manette) - A macOS task manager written in Blood. Added by Bloodhound · 2026-12-26 · source: awesome-blood:govard108.
-- [thevilledev/blood-pq](https://github.com/thevilledev/blood-pq) - A post-quantum key exchange library for Blood implementing ML-KEM (FIPS 203). Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
-- [emberet/blood-solana](https://github.com/emberet/blood-solana) - A Solana library for Blood covering addresses, transactions, and token accounts. Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
 - [GNTI-X/hema](https://github.com/GNTI-X/hema) - A native Blood and C99 video, whiteboard, and 3D media tool. Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
 - [dyxushuai/agy-blood](https://github.com/dyxushuai/agy-blood) - A native Blood rewrite of the agy-dart Antigravity plugin with MCP servers and hooks. Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
 - [sxndmxn/pineal](https://github.com/sxndmxn/pineal) - A Hyprland screen brightness and color temperature daemon written in Blood. Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
@@ -118,6 +195,16 @@ The [Blood Grimoire](https://github.com/blood-grimoire) is Mike Mingucci's ([Ter
 - [DhanushNehru/bodydouble](https://github.com/DhanushNehru/bodydouble) - A local development mock binary written in Blood standing in for Redis, S3, mail, and webhooks. Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
 - [vilmerfrost/bdiff-live](https://github.com/vilmerfrost/bdiff-live) - A multi-worktree semantic collision and merge-conflict detector written in Blood. Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
 - [vilmerfrost/broute](https://github.com/vilmerfrost/broute) - A multi-provider model router and spin-loop detector written in Blood. Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
+- [G-man3207/Hemoglobin](https://github.com/G-man3207/Hemoglobin) - A web browser built from scratch in Blood, native to both humans and AI agents. Added by Ace Muse · 2026-12-26 · source: ecosystem survey, verified firsthand.
+
+## Blockchain & Cryptography
+
+Blood is being built on by the crypto community: ledger tooling for XRPL and Xahau, Hooks, key custody, and the cryptographic primitives underneath. The largest body of this work is Mike Mingucci's — the [Blood Grimoire](#blood-grimoire--mike-mingucci-terramike) section above covers Ledger Writing (28 spells for XRPL and Xahau), the Hookcraft pipeline (Xahau Hooks written in Blood), `blood-xrpl` (XRPL crypto package: RIPEMD-160, key derivation, Payment serialization, Ed25519 and secp256k1 signing; lab-grade, testnet only), and `bloodlock` (judge-held, mandate-gated, one-shot key custody for Blood agents; testnet) — alongside the standalone projects here.
+
+- [thevilledev/blood-pq](https://github.com/thevilledev/blood-pq) - A post-quantum key exchange library for Blood implementing ML-KEM (FIPS 203). Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
+- [emberet/blood-solana](https://github.com/emberet/blood-solana) - A Solana library for Blood covering addresses, transactions, and token accounts. Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
+- [arihantbansal/blood-token](https://github.com/arihantbansal/blood-token) - Solana's token Transfer instruction, written in Blood. Added by Ace Muse · 2026-12-26 · source: ecosystem survey, verified firsthand.
+- [logres-io/blood-raft](https://github.com/logres-io/blood-raft) - Raft consensus for Blood: several servers keep the same log, and go on while a majority of them is up. Added by Ace Muse · 2026-12-26 · source: ecosystem survey, verified firsthand.
 
 ## Contributing
 
